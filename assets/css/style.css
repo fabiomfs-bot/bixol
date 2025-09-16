@@ -8319,7 +8319,17 @@ i {
             line-height: 15px; }
     @media (max-width: 1199.98px) {
       .home2-hero-slider .appoinment-form {
-        display: none; } }
+        position: relative;
+        top: 0;
+        right: auto;
+        display: block;
+        margin: 40px auto 0;
+        width: 100%;
+        max-width: 500px;
+        padding: 50px 35px; } }
+    @media (max-width: 767.98px) {
+      .home2-hero-slider .appoinment-form {
+        padding: 40px 25px; } }
 
 /************** Home2 About Section **************/
 .home2-about-section .about-left .img-wrapper {
